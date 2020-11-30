@@ -1,0 +1,16 @@
+@BTBEU-9414 @pricing
+Feature: Pricing
+  As a customer user
+  I want to search a products
+  So that I can product price
+
+  @sk @BTBEU-6327 @BTBEU-5674
+  Scenario Outline: Product does NOT have discount label for customer in auto-complete
+    Given a credit user is logged in
+    When I search for product <Product> over search overlay
+    And I should not see <DiscountType> label on the product
+    Examples:
+      | Product             | DiscountType  |
+      | specialOfferProduct | special offer |
+      | myDiscountProduct   | my discount   |
+      | leafletProduct      | leaflet       |

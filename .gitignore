@@ -1,0 +1,22 @@
+# IntelliJ project files
+.idea
+*.iml
+out
+gen
+.DS_Store
+.test
+.eslintrc*
+
+
+# Dependency directories
+node_modules/
+package-lock.json
+test/reports/allure-results
+test/reports/errorShots
+local.log
+test.js
+phantomjs.log
+browserstack.err
+browserstack-reports
+WDIO.xunit*
+local.log

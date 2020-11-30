@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:MT_OrderHistory xmlns:ns0="http://heineken.com/Hybris/OrderHistory">
+    <opCo>huk</opCo>
+    <order>
+        <header>
+            <orderNumber>00001013</orderNumber>
+            <hybrisReferenceNumber>00001013</hybrisReferenceNumber>
+            <documentType>YWAO</documentType>
+            <orderStatus>A</orderStatus>
+            <companyCode>01</companyCode>
+            <salesOrg></salesOrg>
+            <distrbutionChannel></distrbutionChannel>
+            <divison></divison>
+            <soldToParty>testautomationSoldToUK</soldToParty>
+            <shipToParty>testautomationShipToUK</shipToParty>
+            <reqDeliveryDate>2019-07-15T00:00:00Z</reqDeliveryDate>
+            <salesDocumentCurrency>GBP</salesDocumentCurrency>
+            <netValue>0.00</netValue>
+            <tax>0</tax>
+        </header>
+        <items>
+            <item>
+                <lineItem>10</lineItem>
+                <material>PUK01</material>
+                <materialType>Beer</materialType>
+                <quantity>6</quantity>
+                <salesUnit>NH</salesUnit>
+                <netSellingPrice>0.00</netSellingPrice>
+                <freeOfChargeFlag></freeOfChargeFlag>
+                <freeOfChargeTaxType></freeOfChargeTaxType>
+                <isPromotionItem></isPromotionItem>
+                <isMaterialAvailable></isMaterialAvailable>
+                <updatedNetSellingPrice>0.00</updatedNetSellingPrice>
+                <tax>0.00</tax>
+                <confirmedQuantity></confirmedQuantity>
+                <rejectionReason>rejected</rejectionReason>
+                <conditions />
+                <messages />
+            </item>
+        </items>
+    </order>
+</ns0:MT_OrderHistory>

@@ -1,0 +1,144 @@
+{
+  "api":{
+    "impexImport": "dsxio/rest/automation/impex/import"
+  },
+  "url": {
+    "hac": "hac/login.jsp",
+    "storeFront": "",
+    "loginASM": "login?asm=true",
+    "login": "login",
+    "register": "register",
+    "cart": "cart",
+    "orderTemplate": "orderTemplate",
+    "promotions": "promotions",
+    "resetPassword": "login/pw/change?token=",
+    "category": "c/1",
+    "categories": {
+      "emptyCrate": "c/Prepravka-ZLATÝ-BAŽANT-´73-20x500ml/p/1070254"
+    },
+    "bundles": "search/show?q=%3Arelevance%3AbundleProductFlag%3Atrue",
+    "webservicesEndpoint":"ws410/rest/",
+    "privacyConsent": "privacyconsents/",
+    "basestores": "basestores/",
+    "store": "hsk/",
+    "mailtrap": "https://mailtrap.io/api/v1"
+  },
+  "users": {
+    "hac": {
+      "username": "admin",
+      "password": "nimda"
+    },
+    "ws410": {
+      "username": "admin",
+      "password": "nimda"
+    },
+    "shipTo": {
+      "username": "shipto1@heineken.sk",
+      "password": "12341234"
+    },
+    "shipTo3": {
+      "username": "shipto3@heineken.sk",
+      "password": "12341234"
+    },
+    "soldTo": {
+      "username": "0011400424@heineken.sk",
+      "password": "12341234"
+    },
+    "soldToBlocked": {
+      "username": "soldto_blocked@heineken.sk",
+      "password": "12341234"
+    },
+    "group": {
+      "username": "group@heineken.sk",
+      "password": "12341234"
+    },
+    "asmManager": {
+      "username": "asagent",
+      "password": "12341234"
+    },
+    "asmAgent": {
+      "username": "asagentsales",
+      "password": "12341234"
+    },
+    "automated": {
+      "username": "heinekenauto@gmail.com",
+      "password": "testauto1234"
+    },
+    "licensed": {
+      "username": "automation_shipto_license@heineken.sk",
+      "password": "12341234"
+    },
+    "nonLicensed": {
+      "username": "automation_soldto_no_license@heineken.sk",
+      "password": "12341234"
+    },
+    "credit": {
+      "username": "automation_soldto_credit@heineken.sk",
+      "password": "12341234"
+    },
+    "nonCredit": {
+      "username": "automation_soldto_nocredit@heineken.sk",
+      "password": "12341234"
+    },
+    "soldto1_manager":{
+      "username": "soldto1_manager@heineken.sk",
+      "password": "12341234"
+    }
+  },
+  "customerNumber": "0000591762",
+  "lastName": "TestLastName",
+  "telephone": "32119933991",
+  "address": "74 Green Ridges Headington",
+  "town": "Oxford",
+  "postalCode": "OX3 8LZ",
+  "mobileNumber": "0032119933991",
+  "userEmail": "heinekenauto@gmail.com",
+  "hnkEmployeeEmail": "heineken.ecxio@gmail.com",
+  "automatedName": "Auto",
+  "automatedText": "Please ignore - Automated test is in progress !!!",
+  "amounts": {
+    "amount": "120"
+  },
+  "products":{
+    "emptyCrate":"1070254",
+    "spiritProduct":"PSK09",
+    "product01":"PSK01",
+    "product02":"PSK02",
+    "product03":"PSK03",
+    "product04":"PSK04",
+    "product05":"PSK05",
+    "crate01":"1070231",
+    "crate02":"1070057",
+    "outOfStock01":"PSK_OOS_1",
+    "outOfStock03":"PSK_OOS_2",
+    "specialOfferProduct":"AUTOMATION-PSK01-special-offer",
+    "myDiscountProduct":"AUTOMATION-PSK02-my-discount",
+    "leafletProduct":"AUTOMATION-PSK03-leaflet",
+    "automation01":"AUTOMATION-PSK01",
+    "automation02":"AUTOMATION-PSK02",
+    "automation03":"AUTOMATION-PSK03",
+    "Heineken":"Heineken"
+  },
+
+  "productCode": ["PSK10","PSK06"],
+  "productBundle":"A191",
+  "productAmountForBundle":"6",
+  "qualifyingAmountForPromotions":"6",
+  "offeredProductAmount":"1",
+  "category":"1",
+  "minimumAmountOfProducts":"2",
+  "defaultPollingTime": 3000,
+  "defaultPollingInterval": 5,
+
+
+  "mastercardCardholderName":"Test Test",
+  "mastercardCardholderNumber":"5399 9999 9999 9999",
+  "mastercardVerificationCode":"313",
+  "mastercardExpirationMonth":"12",
+  "mastercardExpirationYear":"2022",
+  "paymentAmount":"200",
+
+  "cronjobs": {
+    "fullDocumentIndex": "full-hskUserDocumentIndex-cronJob"
+  }
+}

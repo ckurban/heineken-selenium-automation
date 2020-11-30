@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<b2bunit uid="soldto1UK">
+    <deliveryChargeExcludeOffday>true</deliveryChargeExcludeOffday>
+    <deliveryChargeExcludeSameday>true</deliveryChargeExcludeSameday>
+</b2bunit>

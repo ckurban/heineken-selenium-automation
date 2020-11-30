@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:MT_OrderHistory xmlns:ns0="http://heineken.com/Hybris/OrderHistory">
+    <opCo>huk</opCo>
+    <order>
+        <header>
+            <orderNumber>00001013</orderNumber>
+            <hybrisReferenceNumber>00001013</hybrisReferenceNumber>
+            <documentType>ZSO</documentType>
+            <orderStatus>B</orderStatus>
+            <companyCode>01</companyCode>
+            <salesOrg>40</salesOrg>
+            <distrbutionChannel>50</distrbutionChannel>
+            <divison>60</divison>
+            <soldToParty>testautomationSoldToUK</soldToParty>
+            <shipToParty>testautomationShipToUK</shipToParty>
+            <reqDeliveryDate>2019-08-9T00:00:00Z</reqDeliveryDate>
+            <salesDocumentCurrency>GBP</salesDocumentCurrency>
+            <netValue>12</netValue>
+            <tax>2</tax>
+            <paymentType />
+            <conditions />
+            <messages />
+        </header>
+        <items>
+            <item>
+                <lineItem>10</lineItem>
+                <material>PUK01</material>
+                <materialType>Beer</materialType>
+                <quantity>6</quantity>
+                <salesUnit>NH</salesUnit>
+                <netSellingPrice>6.49</netSellingPrice>
+                <freeOfChargeFlag>true</freeOfChargeFlag>
+                <freeOfChargeTaxType>1</freeOfChargeTaxType>
+                <isPromotionItem>true</isPromotionItem>
+                <updatedNetSellingPrice>6.49</updatedNetSellingPrice>
+                <tax>295.39</tax>
+                <confirmedQuantity>6</confirmedQuantity>
+                <rejectionReason></rejectionReason>
+                <conditions />
+                <messages />
+            </item>
+            <item>
+                <lineItem>20</lineItem>
+                <material>PUK06</material>
+                <materialType>Beer</materialType>
+                <quantity>6</quantity>
+                <salesUnit>NH</salesUnit>
+                <netSellingPrice>6.49</netSellingPrice>
+                <freeOfChargeFlag>false</freeOfChargeFlag>
+                <freeOfChargeTaxType>1</freeOfChargeTaxType>
+                <isPromotionItem>true</isPromotionItem>
+                <updatedNetSellingPrice>6.49</updatedNetSellingPrice>
+                <tax>295.39</tax>
+                <confirmedQuantity>6</confirmedQuantity>
+                <rejectionReason></rejectionReason>
+                <conditions />
+                <messages />
+            </item>
+        </items>
+    </order>
+</ns0:MT_OrderHistory>

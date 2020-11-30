@@ -1,0 +1,9 @@
+{
+  "success" : "Successo",
+  "priceLinesLabels": {
+    "vat": "Prezzo con IVA",
+    "subtotal": "Totale parziale",
+    "totale":"Totale",
+    "totaleNettoIVA":"Totale (Netto IVA)"
+  }
+}

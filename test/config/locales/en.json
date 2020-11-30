@@ -1,0 +1,16 @@
+{
+	"registration": "registration",
+	"aboutUs": "About Us",
+	"success": "Success",
+	"AWRS": "AWRS",
+	"warningMessageForSalesBlockedOnPrompt": "warningMessageForSalesBlockedOnPrompt",
+	"existingItemText": "YOUR EXISTING BASKET - 1 ITEMS",
+	"addedNewItemText": "YOUR RECENTLY ADDED PRODUCTS - 1 ITEMS",
+	"basketEmptyTxt": "Your basket is empty",
+	"cancelBtn": "Cancel",
+	"cancelChangesBtnText": "Cancel changes",
+	"Sent for Approval": "Sent for Approval",
+	"awaiting approval": "awaiting approval",
+	"APPROVED": "APPROVED",
+	"REJECTED": "REJECTED"
+}

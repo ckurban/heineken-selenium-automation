@@ -1,0 +1,1 @@
+if exist test\\reports (rmdir /Q /S test\\reports)

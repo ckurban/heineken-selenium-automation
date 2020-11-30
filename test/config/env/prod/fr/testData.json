@@ -1,0 +1,72 @@
+{
+  "url": {
+    "hac": "hac/login.jsp",
+    "storeFront": "fr/hfr/fr/EUR/",
+    "loginASM": "login?asm=true",
+    "login": "login",
+    "register": "register",
+    "cart": "cart",
+    "orderTemplate": "orderTemplate",
+    "promotions": "promotions",
+    "resetPassword": "login/pw/change?token=",
+    "category": "c/ecommerce_wine",
+    "bundles": "search/show?q=%3Arelevance%3AbundleProductFlag%3Atrue"
+  },
+  "users": {
+    "shipTo": {
+      "username": "0000522419@huk.com",
+      "password": "12341234"
+    },
+    "soldTo": {
+      "username": "0000134141@huk.com",
+      "password": "test12341234"
+    },
+    "soldToBlocked": {
+      "username": "0000215934@huk.com",
+      "password": "12341234"
+    },
+    "group": {
+      "username": "group@socialleedsclub.co.uk",
+      "password": "12341234"
+    },
+    "asmManager": {
+      "username": "asagent",
+      "password": "12341234"
+    },
+    "asmAgent": {
+      "username": "asagentsales",
+      "password": "12341234"
+    }
+  },
+  "customerNumber": "0000591762",
+  "lastName": "TestLastName",
+  "telephone": "0032119933991",
+  "address": "74 Green Ridges Headington",
+  "town": "Oxford",
+  "postalCode": "OX3 8LZ",
+  "mobileNumber": "0032119933991",
+  "userEmail": "heinekenauto@gmail.com",
+  "hnkEmployeeEmail": "heineken.ecxio@gmail.com",
+
+  "automatedName": "Auto",
+  "automatedText": "Please ignore - Automated test is in progress !!!",
+  "amount": "120",
+  "productCode": ["KE58","DP48"],
+  "productBundle":"A191",
+  "productAmountForBundle":"6",
+  "qualifyingAmountForPromotions":"6",
+  "offeredProductAmount":"1",
+  "category":"1",
+  "minimumAmountOfProducts":"2",
+  "defaultPollingTime": 3000,
+  "defaultPollingInterval": 5,
+
+
+  "mastercardCardholderName":"Test Test",
+  "mastercardCardholderNumber":"5399 9999 9999 9999",
+  "mastercardVerificationCode":"313",
+  "mastercardExpirationMonth":"12",
+  "mastercardExpirationYear":"2022",
+  "paymentAmount":"200"
+
+}

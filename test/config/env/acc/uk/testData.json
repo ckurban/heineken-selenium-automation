@@ -1,0 +1,126 @@
+{
+  "spbBaseUrl": "https://accdirect.starpubsandbars.co.uk/spb/en/GBP/",
+  "api": {
+    "impexImport": "/dsxio/rest/automation/impex/import"
+  },
+  "url": {
+    "hac": "hac/login.jsp",
+    "loginASM": "login?asm=true",
+    "login": "login",
+    "register": "register",
+    "cart": "cart",
+    "orderTemplate": "orderTemplate",
+    "promotions": "promotions",
+    "resetPassword": "login/pw/change?token=",
+    "category": "c/1",
+    "bundles": "search/show?q=%3Arelevance%3AbundleProductFlag%3Atrue"
+  },
+  "users": {
+    "hac": {
+      "username": "admin",
+      "password": "nimda"
+    },
+    "ws410": {
+      "username": "automation_ws",
+      "password": "testautomation12341234"
+    },
+    "spb": {
+      "username": "autotestspbqa@huk.com",
+      "password": "12341234"
+    },
+    "shipTo": {
+      "username": "0000102572@huk.com",
+      "password": "12341234"
+    },
+    "soldTo": {
+      "username": "0000102572@huk.com",
+      "password": "12341234"
+    },
+    "soldToBlocked": {
+      "username": "0000565114@huk.com",
+      "password": "12341234"
+    },
+    "group": {
+      "username": "group@company.com",
+      "password": "12341234"
+    },
+    "asmManager": {
+      "username": "asagent",
+      "password": "12341234"
+    },
+    "asmAgent": {
+      "username": "asagentsales",
+      "password": "12341234"
+    },
+    "automated": {
+      "username": "heinekenauto@gmail.com",
+      "password": "testauto1234"
+    },
+    "licensed": {
+      "username": "automation_shipto_license@heineken.sk",
+      "password": "12341234"
+    },
+    "nonLicensed": {
+      "username": "automation_soldto_no_license@heineken.sk",
+      "password": "12341234"
+    },
+    "credit": {
+      "username": "automation_soldto_credit@heineken.sk",
+      "password": "12341234"
+    },
+    "nonCredit": {
+      "username": "automation_soldto_nocredit@heineken.sk",
+      "password": "12341234"
+    }
+  },
+  "outletNumber": "0000123456",
+  "outletPostCode": "EH12 9JZ",
+
+  "customerNumber": "0000591762",
+  "lastName": "TestLastName",
+  "telephone": "0032119933991",
+  "address": "74 Green Ridges Headington",
+  "town": "Oxford",
+  "postalCode": "OX3 8LZ",
+  "mobileNumber": "0032119933991",
+  "userEmail": "heinekenauto@gmail.com",
+  "hnkEmployeeEmail": "heineken.ecxio@gmail.com",
+  "automatedName": "Auto",
+  "automatedText": "Please ignore - Automated test is in progress !!!",
+  "amount": "12",
+  "amounts": {
+    "amountUnderCreditLimit": "6",
+    "amountOverCreditLimit": "30",
+    "creditLimitAmount": "40"
+  },
+  "products": {
+    "emptyCrate": "1070254",
+    "spiritProduct": "PUK09",
+    "product01": "DP48",
+    "product02": "DP48",
+    "product03": "DP48",
+    "product04": "DP48",
+    "product05": "DP48",
+    "crate01": "1070231",
+    "crate02": "1070057"
+  },
+  "productCode": [
+    "DP48",
+    "AA58"
+  ],
+  "productBundle": "A191",
+  "productAmountForBundle": "6",
+  "qualifyingAmountForPromotions": "6",
+  "offeredProductAmount": "1",
+  "category": "1",
+  "minimumAmountOfProducts": "2",
+  "defaultPollingTime": 3000,
+  "defaultWaitUntilTimeout": 30000,
+  "defaultPollingInterval": 5,
+  "mastercardCardholderName": "Test Test",
+  "mastercardCardholderNumber": "5399 9999 9999 9999",
+  "mastercardVerificationCode": "313",
+  "mastercardExpirationMonth": "12",
+  "mastercardExpirationYear": "2022",
+  "paymentAmount": "200"
+}

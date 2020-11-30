@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:MT_OrderSubmit_Resp xmlns:ns0="http://heineken.com/Hybris/OrderSubmit">
+    <header>
+        <opCo>huk</opCo>
+        <orderNumber>TestOrder1</orderNumber>
+        <hybrisReferenceNumber>TestOrder1</hybrisReferenceNumber>
+        <salesOrg>40</salesOrg>
+        <distrbutionChannel>50</distrbutionChannel>
+        <divison>60</divison>
+        <soldToParty>testautomationSoldToUK</soldToParty>
+        <shipToParty>testautomationShipToUK</shipToParty>
+        <reqDeliveryDate>2018-12-12T00:00:00Z</reqDeliveryDate>
+        <salesDocumentCurrency>GBP</salesDocumentCurrency>
+        <!--<moqQuantity>12</moqQuantity>-->
+        <!--<netValue>12</netValue>-->
+        <!--<tax>2</tax>-->
+        <messages>
+            <message>
+                <type />
+                <messageClass />
+                <code />
+                <text />
+            </message>
+
+        </messages>
+
+    </header>
+    <items />
+</ns0:MT_OrderSubmit_Resp>

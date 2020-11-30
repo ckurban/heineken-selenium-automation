@@ -1,0 +1,44 @@
+{
+	"gdprConsentFromRegisteredUser":{
+		"add":{
+			"query": "INSERT_UPDATE PrivacyConsent;customeruid[unique=true];consentagreed\n",
+			"data" : ";{email};true;"
+		},
+		"remove":{
+			"query": "REMOVE PrivacyConsent;customeruid[unique=true]\n",
+			"data": ";{email};"
+		}
+	},
+
+	"orderSimulate":{
+		"query": "UPDATE HeinekenFeatureConfiguration;key(unique=true);value;\n",
+		"data": ";sap.interface.mock.order.simulate;{condition};"
+	},
+
+	"captcha":{
+		"enable":{
+			"query": "UPDATE BaseStore;uid[unique=true];captchaCheckEnabled\n",
+			"data": ";{opco};true;"
+		},
+		"disable":{
+			"query": "UPDATE BaseStore;uid[unique=true];captchaCheckEnabled\n",
+			"data": ";{opco};false;"
+		},
+		"default":{
+
+		}
+	},
+
+	"changeFeatureForStore":{
+		"query": "UPDATE HeinekenFeatureConfiguration;key[unique=true]; store(uid)[unique=true, default={store}];value;\n",
+		"data":";{key};;{condition};"
+	},
+
+	"resetDefaultPriceLinesFeaturesForStore":{
+		"query": "UPDATE HeinekenFeatureConfiguration; store(uid)[unique=true, default={store}]; key[unique=true];value;\n"
+	},
+
+	"unblockIP":{
+		"query": "REMOVE BruteForceAttackIpCounter[batchmode=true];itemType(code)[unique=true];\n;BruteForceAttackIpCounter;\n"
+	}
+}

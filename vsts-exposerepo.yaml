@@ -1,0 +1,16 @@
+name: $(BuildID)
+phases:
+- phase: Phase_1
+  displayName: Expose repo as artifact
+  steps:
+  - task: CopyFiles@2
+    displayName: 'Copy source'
+    inputs:
+      SourceFolder: '$(Build.SourcesDirectory)'
+      Contents: '**'
+      TargetFolder: '$(Build.ArtifactStagingDirectory)'
+
+  - task: PublishBuildArtifacts@1
+    displayName: 'Publish source'
+    inputs:
+      ArtifactName: Heineken-Test-Automation
